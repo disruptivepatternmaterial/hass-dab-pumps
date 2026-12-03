@@ -10,6 +10,6 @@
   "iot_class": "cloud_push",
   "issue_tracker": "https://github.com/disruptivepatternmaterial/hass-dab-pumps/issues",
   "loggers": ["custom_components.dabpumps"],
-  "requirements": ["pydabpumps==2.2.2"],
+  "requirements": ["pydabpumps==2.2.3"],
   "version": "2026.11.1"
 }
